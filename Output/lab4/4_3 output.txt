@@ -1,0 +1,46 @@
+=== EX 4.2 Input Capture Menu ===
+1) Send measured frequency
+2) Send measured duty cycle
+3) Print menu again
+Generator: TIM2 PWM on PA5 (jumper PA5->PA6)
+=== EX 4.2 Input Capture Menu ===
+1) Send measured frequency
+2) Send measured duty cycle
+3) Print menu again
+4) Send MAX frequency since start
+5) Send MIN frequency since start
+MAX frequency: 0 Hz
+MIN frequency: 0 Hz
+Measured Frequency: 100.00 Hz
+Measured Frequency: 100.00 Hz
+Measured Frequency: 100.00 Hz
+Measured Duty cycle: 90.0 %
+=== EX 4.2 Input Capture Menu ===
+1) Send measured frequency
+2) Send measured duty cycle
+3) Print menu again
+4) Send MAX frequency since start
+5) Send MIN frequency since start
+
+=== EX 4.2 Input Capture Menu ===
+1) Send measured frequency
+2) Send measured duty cycle
+3) Print menu again
+4) Send MAX frequency since start
+5) Send MIN frequency since start
+MAX frequency: 100 Hz
+MIN frequency: 0 Hz
+=== EX 4.2 Input Capture Menu ===
+1) Send measured frequency
+2) Send measured duty cycle
+3) Print menu again
+4) Send MAX frequency since start
+5) Send MIN frequency since start
+=== EX 4.2 Input Capture Menu ===
+1) Send measured frequency
+2) Send measured duty cycle
+3) Print menu again
+4) Send MAX frequency since start
+5) Send MIN frequency since start
+MIN frequency: 100 Hz
+MAX frequency: 100 Hz

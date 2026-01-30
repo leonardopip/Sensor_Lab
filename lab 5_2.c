@@ -302,25 +302,14 @@ static void MX_GPIO_Init(void)
 /* USER CODE BEGIN 4 */
 void HAL_TIM_OC_DelayElapsedCallback(TIM_HandleTypeDef *htim)
 {
-	int32_t accelerometro_nonFiltrato, temp_int_only,pres_int,hum_int;
-	int32_t media5_x,media5_y,media5_z,media50_x,media50_y,media50_z;
-
-	int32_t acc_x_puro =0;
-	int32_t acc_y_puro =0;
-	int32_t acc_z_puro =0;
-
-
-
     if (htim->Instance == TIM3)
     {
-
+      
         uint32_t current_compare = __HAL_TIM_GET_COMPARE(htim, TIM_CHANNEL_1);
         uint32_t new_compare = current_compare + timer_value;
 
         __HAL_TIM_SET_COMPARE(htim, TIM_CHANNEL_1, new_compare);
 
-			if (parte2 ==1)
-			{
 
 
 				if (IKS01A3_ENV_SENSOR_GetValue(temperature, ENV_TEMPERATURE, &temp1) == BSP_ERROR_NONE)
@@ -338,7 +327,6 @@ void HAL_TIM_OC_DelayElapsedCallback(TIM_HandleTypeDef *htim)
 
 				int len = snprintf(tx_buffer, sizeof(tx_buffer), "%2.1f %2.1f %2.1f \r\n", &temp1,&pres,&humid);
 				HAL_UART_Transmit_IT(&huart2, (uint8_t*)tx_buffer, len);
-			}
 			HAL_GPIO_TogglePin(LD2_GPIO_Port, LD2_Pin);
 	}
 }

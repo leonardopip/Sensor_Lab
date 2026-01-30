@@ -1,0 +1,23 @@
+=== Welcome to STM32 UART Menu ===
+1) Toggle LED2
+2) Read pushbutton status
+3) Print menu again
+Type a number and press Enter...
+LED toggled!
+LED toggled!
+LED toggled!
+LED toggled!
+BUTTON: RELEASED
+=== Welcome to STM32 UART Menu ===
+1) Toggle LED2
+2) Read pushbutton status
+3) Print menu again
+Type a number and press Enter...
+LED toggled!
+LED toggled!
+BUTTON: RELEASED
+=== Welcome to STM32 UART Menu ===
+1) Toggle LED2
+2) Read pushbutton status
+3) Print menu again
+Type a number and press Enter...

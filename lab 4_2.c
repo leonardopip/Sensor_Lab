@@ -452,7 +452,7 @@ void HAL_TIM_IC_CaptureCallback(TIM_HandleTypeDef *htim)
 {
   if (htim->Instance == TIM3 && htim->Channel == HAL_TIM_ACTIVE_CHANNEL_1)
   {
-    uint16_t c = HAL_TIM_ReadCapturedValue(htim, TIM_CHANNEL_1);
+    uint16_t c = HAL_TIM_ReadCapturedValue(htim, TIM_CHANNEL_1); //Definisco il current value del timer
 
     /* TIM3_CH1 on PA6 -> read PA6 level to detect edge */
     GPIO_PinState level = HAL_GPIO_ReadPin(GPIOA, GPIO_PIN_6);
@@ -460,19 +460,19 @@ void HAL_TIM_IC_CaptureCallback(TIM_HandleTypeDef *htim)
     if (level == GPIO_PIN_SET)
     {
       /* Rising edge */
-      if (have_rise)
+      if (have_rise) //flag che memorizza se è passato l'ultimo fronte d'onda 
       {
         period_ticks = diff16(c, last_rise);
         new_measure = 1;
         frequency = (float)TIM_TICK_HZ / (float)period_ticks;;
-		if (frequency > max)
-		{
-			max = frequency;
-		}
-		else if (frequency<min)
-		{
-			min = frequency;
-		}
+        if (frequency > max)
+        {
+          max = frequency;
+        }
+        else if (frequency<min)
+        {
+          min = frequency;
+        }
       }
       last_rise = c;
       have_rise = 1;

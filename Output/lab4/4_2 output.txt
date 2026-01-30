@@ -1,0 +1,86 @@
+
+=== EX 4.2 Input Capture Menu ===
+1) Send measured frequency
+2) Send measured duty cycle
+3) Print menu again
+Generator: TIM2 PWM on PA5 (jumper PA5->PA6)
+=== EX 4.2 Input Capture Menu ===
+1) Send measured frequency
+2) Send measured duty cycle
+3) Print menu again
+Generator: TIM2 PWM on PA5 (jumper PA5->PA6)
+Measured Duty cycle: 37.1 %
+Measured Duty cycle: 43.6 %
+Measured Frequency: 49.23 Hz
+Measured Frequency: 50.01 Hz
+Measured Frequency: 49.18 Hz
+Measured Frequency: 49.17 Hz
+Measured Frequency: 49.30 Hz
+Measured Frequency: 49.17 Hz
+Measured Frequency: 49.23 Hz
+Measured Frequency: 50.01 Hz
+Measured Frequency: 79.47 Hz
+Measured Frequency: 49.39 Hz
+=== EX 4.2 Input Capture Menu ===
+1) Send measured frequency
+2) Send measured duty cycle
+3) Print menu again
+Generator: TIM2 PWM on PA5 (jumper PA5->PA6)
+=== EX 4.2 Input Capture Menu ===
+1) Send measured frequency
+2) Send measured duty cycle
+3) Print menu again
+Generator: TIM2 PWM on PA5 (jumper PA5->PA6)
+Measured Duty cycle: 0.0 %
+Measured Duty cycle: 0.0 %
+Measured Duty cycle: 0.0 %
+Measured Duty cycle: 0.0 %
+Measured Duty cycle: 0.0 %
+Measured Frequency: 49.37 Hz
+Measured Frequency: 49.65 Hz
+Measured Frequency: 50.01 Hz
+Measured Frequency: 49.25 Hz
+Measured Frequency: 79.87 Hz
+Measured Frequency: 49.30 Hz
+Measured Frequency: 1499.25 Hz
+Measured Frequency: 49.31 Hz
+Measured Frequency: 49.31 Hz
+Measured Frequency: 49.42 Hz
+=== EX 4.2 Input Capture Menu ===
+1) Send measured frequency
+2) Send measured duty cycle
+3) Print menu again
+Generator: TIM2 PWM on PA5 (jumper PA5->PA6)
+=== EX 4.2 Input Capture Menu ===
+1) Send measured frequency
+2) Send measured duty cycle
+3) Print menu again
+Generator: TIM2 PWM on PA5 (jumper PA5->PA6)
+Measured Duty cycle: 0.0 %
+=== EX 4.2 Input Capture Menu ===
+1) Send measured frequency
+2) Send measured duty cycle
+3) Print menu again
+Generator: TIM2 PWM on PA5 (jumper PA5->PA6)
+=== EX 4.2 Input Capture Menu ===
+1) Send measured frequency
+2) Send measured duty cycle
+3) Print menu again
+Generator: TIM2 PWM on PA5 (jumper PA5->PA6)
+Measured Duty cycle: 30.0 %
+Measured Duty cycle: 30.0 %
+Measured Frequency: 150.01 Hz
+=== EX 4.2 Input Capture Menu ===
+1) Send measured frequency
+2) Send measured duty cycle
+3) Print menu again
+Generator: TIM2 PWM on PA5 (jumper PA5->PA6)
+=== EX 4.2 Input Capture Menu ===
+1) Send measured frequency
+2) Send measured duty cycle
+3) Print menu again
+Generator: TIM2 PWM on PA5 (jumper PA5->PA6)
+Measured Duty cycle: 90.0 %
+Measured Frequency: 150.01 Hz
+Measured Frequency: 150.01 Hz
+Measured Frequency: 150.01 Hz
